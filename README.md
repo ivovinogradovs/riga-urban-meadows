@@ -99,4 +99,4 @@ remotes::install_github("STBrinkmann/osmlanduseR")
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)  
-**Author:** Ivo Vinogradovs
+
